@@ -19,7 +19,7 @@ I turn business questions into useful data tools, reports, and AI workflows.
 I'm a Business Intelligence Developer at the Washington State University Foundation with **13+ years of experience in data, BI, and analytics**. I build data processes and reports that work well for real business needs. I also build AI tools that help automate analysis.
 
 - 🔭 Currently building data engineering and analytics solutions with **Python** and **Microsoft Fabric**
-- 🤖 Building AI workflows with **Google Gemini** and **LangChain**
+- 🤖 Building AI workflows with **LLMs** and **LangChain**
 - 📊 Experienced in business intelligence, data visualization, and predictive analytics
 - 🤝 Skilled in working with teams, planning projects, and turning business needs into data solutions
 - 💬 Happy to connect about data engineering, analytics, BI, and practical AI
@@ -36,7 +36,7 @@ I'm a Business Intelligence Developer at the Washington State University Foundat
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![Azure Data Factory](https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Large Language Models](https://img.shields.io/badge/Large_Language_Models-6C63FF?style=flat-square&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 
 ## Featured project
@@ -45,7 +45,7 @@ I'm a Business Intelligence Developer at the Washington State University Foundat
 
 An AI workflow that gathers market data for India and the United States, summarizes news and market sentiment, creates a PDF report, and sends it to Slack every morning.
 
-**Built with:** Python · LangChain · Google Gemini · DuckDuckGo · FPDF · Slack SDK
+**Built with:** Python · LangChain · LLM APIs · DuckDuckGo · FPDF · Slack SDK
 
 > More projects are on the way. Follow this profile to see what I build next.
 
