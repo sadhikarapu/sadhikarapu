@@ -16,7 +16,7 @@ I turn business questions into useful data tools, reports, and AI workflows.
 
 ## About me
 
-I'm a Business Intelligence Developer at the Washington State University Foundation with **13+ years of experience in data, BI, and analytics**. I build data processes and reports that work well for real business needs. I also build AI tools that help automate analysis.
+I currently work as a Business Intelligence Developer at the Washington State University Foundation. I have **more than 13 years of experience in data, business intelligence, and analytics**. I build data pipelines, reports, and analytics solutions that help teams make better decisions. I also use AI to automate analysis and simplify business processes.
 
 - 🔭 Currently building data engineering and analytics solutions with **Python** and **Microsoft Fabric**
 - 🤖 Building AI workflows with **LLMs** and **LangChain**
@@ -60,12 +60,11 @@ An AI workflow that gathers market data for India and the United States, summari
 
 ## Education & certifications
 
-- **Graduate studies in Management Information Systems**, Northern Illinois University
-- **Bachelor's in Electrical, Electronics & Communications Engineering**, Sri Venkateswara University
+- **Master of Science in Management Information Systems**, Northern Illinois University, USA 🇺🇸
+- **Bachelor's in Electrical, Electronics & Communications Engineering**, Sri Venkateswara University, India 🇮🇳
 - [Google Project Management Certificate](https://www.credly.com/badges/cf069976-556a-4d57-a28b-42e82cb5d78c/linked_in_profile)
 - Google AI
 - Data Science Associate, Dell EMC
-- SAS Certified Base Programmer for SAS 9
 - EMC Academic Associate, Data Science & Big Data Analytics
 
 ---
